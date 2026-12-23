@@ -1,0 +1,9 @@
+/upstream/
+/DualSenseStudio.exe
+/immagini-di-test/
+# Foto di prodotto di terzi: solo in locale
+/cpp-preview/art/
+# Indirizzi dei propri controller: solo in locale
+/cpp-preview/Personale.h
+# Percorso locale del compilatore
+/toolchain.local
